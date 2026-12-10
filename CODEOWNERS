@@ -1,0 +1,7 @@
+# Core functionality
+/src/app.py @Taitv01
+/src/backend/database.py @Taitv01
+/src/backend/routers/auth.py @Taitv01
+
+# Frontend
+/src/static/ @Taitv01
